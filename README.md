@@ -2,12 +2,6 @@
   <img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/banner.svg" width="100%" />
 </p>
 
-## Profile
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/banner.svg" width="100%" />
-</p>
-
 <h3 align="center">Full Stack Developer</h3>
 <p align="center">Building the future, one commit at a time</p>
 
