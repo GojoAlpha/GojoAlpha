@@ -1,12 +1,12 @@
 <div align="center">
 
-[![banner](https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/banner.svg)](https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/banner.svg)
+![GojoAlpha, Full Stack Developer](https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/banner.svg)
 
 ### Full Stack Developer
 
 Building the future, one commit at a time
 
-[![WEBSITE](https://img.shields.io/badge/WEBSITE-axiora--intelligence.vercel.app-7c3aed?style=for-the-badge)](https://axiora-intelligence.vercel.app)
+[![WEBSITE](https://img.shields.io/badge/WEBSITE-axiora--intelligence.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://axiora-intelligence.vercel.app)
 
 </div>
 
@@ -18,9 +18,13 @@ Full stack developer focused on building clean, reliable software — from inter
 
 ---
 
-![PONG-GAME](https://img.shields.io/badge/PONG--GAME-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-b16dff?style=for-the-badge)
+<div align="center">
 
-![AXIORA](https://img.shields.io/badge/AXIORA-000000?style=for-the-badge) ![PRIVATE](https://img.shields.io/badge/PRIVATE-4c1d95?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-axiora--intelligence.vercel.app-7c3aed?style=for-the-badge)](https://axiora-intelligence.vercel.app)
+![PONG-GAME](https://img.shields.io/badge/PONG--GAME-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge)
+
+![AXIORA](https://img.shields.io/badge/AXIORA-000000?style=for-the-badge) ![PRIVATE](https://img.shields.io/badge/PRIVATE-8a6a00?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-axiora--intelligence.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://axiora-intelligence.vercel.app)
+
+</div>
 
 ---
 
@@ -31,9 +35,7 @@ Full stack developer focused on building clean, reliable software — from inter
 
 ---
 
-<!-- ================= pong-game (restyled) ================= -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:0ea5e9&height=70&section=header&text=pong-game&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" alt="pong-game"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=pong-game&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="pong-game"/>
 
 <table>
 <tr>
@@ -57,15 +59,13 @@ open index.html
 
 <div align="center">
 
-[![github.com/GojoAlpha/pong-game](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fpong--game-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GojoAlpha/pong-game)
+[![github.com/GojoAlpha/pong-game](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fpong--game-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/pong-game)
 
 </div>
 
 ---
 
-<!-- ================= nuera-agent (restyled) ================= -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:7c3aed&height=70&section=header&text=nuera-agent&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" alt="nuera-agent"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4a3a00,100:0a0a0a&height=70&section=header&text=nuera-agent&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="nuera-agent"/>
 
 <table>
 <tr>
@@ -79,15 +79,13 @@ open index.html
 
 <div align="center">
 
-[![github.com/GojoAlpha/nuera-agent](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fnuera--agent-0ea5e9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GojoAlpha/nuera-agent)
+[![github.com/GojoAlpha/nuera-agent](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fnuera--agent-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/nuera-agent)
 
 </div>
 
 ---
 
-<!-- ================= Tech Stack (restyled) ================= -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:0ea5e9&height=70&section=header&text=Tech%20Stack&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" alt="Tech Stack"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=Tech%20Stack&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="Tech Stack"/>
 
 <div align="center">
 
@@ -106,7 +104,7 @@ open index.html
 
 ## GitHub Stats
 
-[![stats](https://github-readme-stats.vercel.app/api?username=GojoAlpha&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/GojoAlpha) [![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GojoAlpha&layout=compact&theme=radical&hide_border=true)](https://github.com/GojoAlpha)
+[![stats](https://github-readme-stats.vercel.app/api?username=GojoAlpha&show_icons=true&title_color=f5c400&icon_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true&count_private=true)](https://github.com/GojoAlpha) [![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GojoAlpha&layout=compact&title_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true)](https://github.com/GojoAlpha)
 
 ---
 
