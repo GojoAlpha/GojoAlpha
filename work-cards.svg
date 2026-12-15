@@ -1,41 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Selected work: pong-game, Axiora and nuera-agent" xmlns:c2pa="http://c2pa.org/manifest">
-<defs>
-<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5c400" stop-opacity=".9"/><stop offset="1" stop-color="#f5c400" stop-opacity=".15"/></linearGradient>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121212"/><stop offset="1" stop-color="#070707"/></linearGradient>
-<linearGradient id="tp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
-</defs>
-<g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
-<g transform="translate(0 10)">
-<rect width="280" height="210" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/><rect x="22" width="60" height="3" rx="1.5" fill="url(#tp)"/>
-<text x="22" y="52" font-size="22" font-weight="800" fill="#fffaf0">pong-game</text>
-<text x="258" y="34" text-anchor="end" font-size="10" font-weight="700" letter-spacing="2" fill="#f5c400">PUBLIC</text>
-<text x="22" y="84" font-size="13" fill="#d8d1bd">A simple Pong game with HTML, CSS,</text>
-<text x="22" y="104" font-size="13" fill="#d8d1bd">and JavaScript featuring player</text>
-<text x="22" y="124" font-size="13" fill="#d8d1bd">vs computer gameplay.</text>
-<g font-size="11" font-weight="700" letter-spacing="1" fill="#f5c400" text-anchor="middle">
-<rect x="22" y="166" width="56" height="24" rx="12" fill="#f5c400" fill-opacity=".12" stroke="#f5c400" stroke-opacity=".5"/><text x="50" y="182">HTML</text>
-<rect x="86" y="166" width="48" height="24" rx="12" fill="#f5c400" fill-opacity=".12" stroke="#f5c400" stroke-opacity=".5"/><text x="110" y="182">CSS</text>
-<rect x="142" y="166" width="106" height="24" rx="12" fill="#f5c400" fill-opacity=".12" stroke="#f5c400" stroke-opacity=".5"/><text x="195" y="182">JAVASCRIPT</text>
-</g></g>
-<g transform="translate(310 10)">
-<rect width="280" height="210" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/><rect x="22" width="60" height="3" rx="1.5" fill="url(#tp)"/>
-<text x="22" y="52" font-size="22" font-weight="800" fill="#fffaf0">Axiora</text>
-<circle cx="208" cy="30" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
-<text x="258" y="34" text-anchor="end" font-size="10" font-weight="700" letter-spacing="2" fill="#f5c400">LIVE</text>
-<text x="22" y="84" font-size="13" fill="#d8d1bd">Private project built with</text>
-<text x="22" y="104" font-size="13" fill="#d8d1bd">JavaScript.</text>
-<text x="22" y="138" font-size="12" font-weight="700" fill="#f5c400">axiora-intelligence.vercel.app</text>
-<g font-size="11" font-weight="700" letter-spacing="1" fill="#f5c400" text-anchor="middle">
-<rect x="22" y="166" width="106" height="24" rx="12" fill="#f5c400" fill-opacity=".12" stroke="#f5c400" stroke-opacity=".5"/><text x="75" y="182">JAVASCRIPT</text>
-</g></g>
-<g transform="translate(620 10)">
-<rect width="280" height="210" rx="14" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/><rect x="22" width="60" height="3" rx="1.5" fill="url(#tp)"/>
-<text x="22" y="52" font-size="22" font-weight="800" fill="#fffaf0">nuera-agent</text>
-<text x="258" y="34" text-anchor="end" font-size="10" font-weight="700" letter-spacing="2" fill="#a9a393">PRIVATE</text>
-<text x="22" y="84" font-size="13" fill="#d8d1bd">Private project built with</text>
-<text x="22" y="104" font-size="13" fill="#d8d1bd">TypeScript.</text>
-<g font-size="11" font-weight="700" letter-spacing="1" fill="#f5c400" text-anchor="middle">
-<rect x="22" y="166" width="104" height="24" rx="12" fill="#f5c400" fill-opacity=".12" stroke="#f5c400" stroke-opacity=".5"/><text x="74" y="182">TYPESCRIPT</text>
-</g></g>
-</g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozOGE3NGIxMy1hN2RhLTRjN2MtYTgwZi1iZmVjY2QxNDg1YzEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBMxbeL4hHQLGNyZtxgu67cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxZWZlYjNlNy00NzFkLTRkMjAtYjE5My0yYmIyNzc0MWM3NDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6zArFkhCvuomWvceMXHCLwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHGMRuErH3HZ6NkI7oK3mn6M390uN3Kxe/vpawSbyPPCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGYOD7ai519CIRhOU6ciwIgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGFg414bh3id6fzKbi1S+q7Xq78E2q0oj2e4QuTQ2/7FZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQ8wZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM4YTc0YjEzLWE3ZGEtNGM3Yy1hODBmLWJmZWNjZDE0ODVjMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUzMTE1OWJmLTE1M2EtNDljNy04ZWZjLWJlZGViOTI5MWQyOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAcYxG4Ssfcdno2Qjugreafozf3S43crF7++lrBJvI88KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbgDY0kE1/0j91cXGzN9akKoV7oUGoNAcmZAfDNnmp2+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggA8VuF01B8Y/Swm5NQ7JTlb7X3+1YwDeEq40CY1EZw0F0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH+DQ4+KALSArOLd7mhcxDXaVVYOJsGXyJl/YX+Q8N2l7lBS1xlb+iZphV4LNvGMt0zCPDehaVkNDi5ZhQr+tyQ=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="290" viewBox="0 0 720 290" role="img" aria-labelledby="t">
+  <title id="t">Selected work: pong-game, Axiora and nuera-agent</title>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#261c00"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8860b"/>
+      <stop offset="0.5" stop-color="#ffd54a"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ffc107" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffc107" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="224" height="290" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 700 26px 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #ffd54a; }
+    .desc  { font: 400 16px 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #e8e2cf; }
+    .num   { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8a6d10; letter-spacing: 1px; }
+    .badge { font: 700 10px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }
+    .tagt  { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.6px; fill: #ffd54a; }
+    .tag   { fill: #1a1400; stroke: #6b5200; stroke-width: 1; }
+    .link  { font: 400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #b59a3c; }
+    .pub   { fill: #ffc107; }
+    .pubt  { fill: #000000; }
+    .priv  { fill: #5c4400; }
+    .privt { fill: #ffd54a; }
+    .frame { fill: url(#card); stroke: #8a6d10; stroke-opacity: 0.65; stroke-width: 1; }
+  </style>
+
+  <!-- Column 1: pong-game -->
+  <g transform="translate(0,0)">
+    <g clip-path="url(#clip)">
+      <rect class="frame" width="224" height="290" rx="16"/>
+      <rect width="224" height="290" fill="url(#glow)"/>
+      <rect width="224" height="4" fill="url(#top)"/>
+    </g>
+    <text class="num" x="16" y="31">01</text>
+    <rect class="pub" x="150" y="16" width="58" height="22" rx="11"/>
+    <text class="badge pubt" x="179" y="31" text-anchor="middle">PUBLIC</text>
+    <text class="title" x="16" y="78">pong-game</text>
+    <line x1="16" y1="94" x2="208" y2="94" stroke="#8a6d10" stroke-opacity="0.45"/>
+    <text class="desc" x="16" y="122">A simple Pong game</text>
+    <text class="desc" x="16" y="144">player vs computer,</text>
+    <text class="desc" x="16" y="166">built in HTML, CSS</text>
+    <text class="desc" x="16" y="188">and JavaScript.</text>
+    <rect class="tag" x="16" y="206" width="43" height="22" rx="6"/>
+    <text class="tagt" x="37.500" y="221" text-anchor="middle">HTML</text>
+    <rect class="tag" x="65" y="206" width="36" height="22" rx="6"/>
+    <text class="tagt" x="83" y="221" text-anchor="middle">CSS</text>
+    <rect class="tag" x="107" y="206" width="86" height="22" rx="6"/>
+    <text class="tagt" x="150" y="221" text-anchor="middle">JAVASCRIPT</text>
+    <text class="link" x="16" y="270">GojoAlpha/pong-game</text>
+  </g>
+
+  <!-- Column 2: Axiora -->
+  <g transform="translate(248,0)">
+    <g clip-path="url(#clip)">
+      <rect class="frame" width="224" height="290" rx="16"/>
+      <rect width="224" height="290" fill="url(#glow)"/>
+      <rect width="224" height="4" fill="url(#top)"/>
+    </g>
+    <text class="num" x="16" y="31">02</text>
+    <rect class="priv" x="93" y="16" width="65" height="22" rx="11"/>
+    <text class="badge privt" x="125.500" y="31" text-anchor="middle">PRIVATE</text>
+    <rect class="pub" x="164" y="16" width="44" height="22" rx="11"/>
+    <text class="badge pubt" x="186" y="31" text-anchor="middle">LIVE</text>
+    <text class="title" x="16" y="78">Axiora</text>
+    <line x1="16" y1="94" x2="208" y2="94" stroke="#8a6d10" stroke-opacity="0.45"/>
+    <text class="desc" x="16" y="122">Private project</text>
+    <text class="desc" x="16" y="144">built with JavaScript</text>
+    <text class="desc" x="16" y="166">and live on the web.</text>
+    <rect class="tag" x="16" y="206" width="86" height="22" rx="6"/>
+    <text class="tagt" x="59" y="221" text-anchor="middle">JAVASCRIPT</text>
+    <text class="link" x="16" y="252">axiora-intelligence</text>
+    <text class="link" x="16" y="270">.vercel.app</text>
+  </g>
+
+  <!-- Column 3: nuera-agent -->
+  <g transform="translate(496,0)">
+    <g clip-path="url(#clip)">
+      <rect class="frame" width="224" height="290" rx="16"/>
+      <rect width="224" height="290" fill="url(#glow)"/>
+      <rect width="224" height="4" fill="url(#top)"/>
+    </g>
+    <text class="num" x="16" y="31">03</text>
+    <rect class="priv" x="143" y="16" width="65" height="22" rx="11"/>
+    <text class="badge privt" x="175.500" y="31" text-anchor="middle">PRIVATE</text>
+    <text class="title" x="16" y="78">nuera-agent</text>
+    <line x1="16" y1="94" x2="208" y2="94" stroke="#8a6d10" stroke-opacity="0.45"/>
+    <text class="desc" x="16" y="122">Private TypeScript</text>
+    <text class="desc" x="16" y="144">project for building</text>
+    <text class="desc" x="16" y="166">reliable, structured</text>
+    <text class="desc" x="16" y="188">agent behavior.</text>
+    <rect class="tag" x="16" y="206" width="86" height="22" rx="6"/>
+    <text class="tagt" x="59" y="221" text-anchor="middle">TYPESCRIPT</text>
+    <text class="link" x="16" y="270">GojoAlpha/nuera-agent</text>
+  </g>
+</svg>
+      
