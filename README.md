@@ -2,21 +2,19 @@
 
 ![GojoAlpha, Full Stack Developer](https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/banner.svg)
 
-### Full Stack Developer
-
-Building the future, one commit at a time
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=24&duration=3000&pause=1200&color=F5C400&center=true&vCenter=true&width=700&height=40&lines=Full+Stack+Developer;Building+the+future%2C+one+commit+at+a+time" alt="Full Stack Developer. Building the future, one commit at a time" />
 
 [![WEBSITE](https://img.shields.io/badge/WEBSITE-axiora--intelligence.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://axiora-intelligence.vercel.app)
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
-## About
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=About&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="About"/>
 
 Full stack developer focused on building clean, reliable software — from interactive frontend experiences to backend systems and AI-driven products.
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
@@ -26,14 +24,13 @@ Full stack developer focused on building clean, reliable software — from inter
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
-## Selected Work
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=Selected%20Work&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="Selected Work"/>
 
-| **pong-game**<br>A simple Pong game with HTML, CSS, and JavaScript featuring player vs computer gameplay.<br>`HTML` `CSS` `JAVASCRIPT` | **Axiora**<br>Private project built with JavaScript.<br>[axiora-intelligence.vercel.app](https://axiora-intelligence.vercel.app)<br>`JAVASCRIPT` | **nuera-agent**<br>Private project built with TypeScript.<br>`TYPESCRIPT` |
-| --- | --- | --- |
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/work-cards.svg" width="100%" alt="Selected work: pong-game, Axiora and nuera-agent" />
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=pong-game&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="pong-game"/>
 
@@ -63,9 +60,9 @@ open index.html
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4a3a00,100:0a0a0a&height=70&section=header&text=nuera-agent&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="nuera-agent"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=nuera-agent&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="nuera-agent"/>
 
 <table>
 <tr>
@@ -83,7 +80,7 @@ open index.html
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=Tech%20Stack&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="Tech Stack"/>
 
@@ -100,20 +97,26 @@ open index.html
 
 </div>
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
-## GitHub Stats
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=GitHub%20Stats&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="GitHub Stats"/>
+
+<div align="center">
 
 [![stats](https://github-readme-stats.vercel.app/api?username=GojoAlpha&show_icons=true&title_color=f5c400&icon_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true&count_private=true)](https://github.com/GojoAlpha) [![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GojoAlpha&layout=compact&title_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true)](https://github.com/GojoAlpha)
 
----
+</div>
 
-## 3D Contribution Profile
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=3D%20Contribution%20Profile&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="3D Contribution Profile"/>
 
 [![3d contribution graph](https://raw.githubusercontent.com/GojoAlpha/GojoAlpha/output/profile-3d-contrib/profile-night-rainbow.svg)](https://raw.githubusercontent.com/GojoAlpha/GojoAlpha/output/profile-3d-contrib/profile-night-rainbow.svg)
 
----
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
-## GitHub Activity
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=GitHub%20Activity&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="GitHub Activity"/>
 
 [![contribution snake](https://raw.githubusercontent.com/GojoAlpha/GojoAlpha/output/github-contribution-grid-snake.svg)](https://raw.githubusercontent.com/GojoAlpha/GojoAlpha/output/github-contribution-grid-snake.svg)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0a0a0a,50:4a3a00,100:f5c400" width="100%" alt="" />
