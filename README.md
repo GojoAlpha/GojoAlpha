@@ -22,13 +22,17 @@ Full stack developer focused on building clean, reliable software — from inter
 
 ![AXIORA](https://img.shields.io/badge/AXIORA-000000?style=for-the-badge) ![PRIVATE](https://img.shields.io/badge/PRIVATE-8a6a00?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-axiora--intelligence.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://axiora-intelligence.vercel.app)
 
+![PICXEN](https://img.shields.io/badge/PICXEN-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge)
+
+![AI-RESUME-ANALYZER](https://img.shields.io/badge/AI--RESUME--ANALYZER-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge)
+
 </div>
 
 <img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=Selected%20Work&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="Selected Work"/>
 
-<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/work-cards.svg" width="100%" alt="Selected work: pong-game, Axiora and nuera-agent" />
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/work-cards.svg" width="100%" alt="Selected work: Axiora, pong-game, nuera-agent, picxen and ai-resume-analyzer" />
 
 <img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
@@ -77,6 +81,56 @@ open index.html
 <div align="center">
 
 [![github.com/GojoAlpha/nuera-agent](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fnuera--agent-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/nuera-agent)
+
+</div>
+
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=picxen&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="picxen"/>
+
+<table>
+<tr>
+<td>
+
+**A public JavaScript project.**
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![github.com/GojoAlpha/picxen](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fpicxen-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/picxen)
+
+</div>
+
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=ai-resume-analyzer&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="ai-resume-analyzer"/>
+
+<table>
+<tr>
+<td>
+
+**An AI-powered resume analyzer with ATS score and improvement tips, built with HTML, CSS and JavaScript.**
+
+</td>
+</tr>
+<tr>
+<td>
+
+```bash
+git clone https://github.com/GojoAlpha/ai-resume-analyzer
+open index.html
+```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![github.com/GojoAlpha/ai-resume-analyzer](https://img.shields.io/badge/github.com%2FGojoAlpha%2Fai--resume--analyzer-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/ai-resume-analyzer)
 
 </div>
 
