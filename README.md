@@ -26,6 +26,8 @@ Full stack developer focused on building clean, reliable software — from inter
 
 ![AI-RESUME-ANALYZER](https://img.shields.io/badge/AI--RESUME--ANALYZER-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge)
 
+![SHORTTUBE](https://img.shields.io/badge/SHORTTUBE-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-shorttube.alphaverse02007.workers.dev-f5c400?style=for-the-badge&labelColor=000000)](https://shorttube.alphaverse02007.workers.dev)
+
 </div>
 
 <img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
@@ -136,6 +138,26 @@ open index.html
 
 <img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=ShortTube&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="ShortTube"/>
+
+<table>
+<tr>
+<td>
+
+**A YouTube Shorts style vertical video feed web app with search, like and share, running on Cloudflare Workers.**
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![LIVE DEMO](https://img.shields.io/badge/LIVE%20DEMO-shorttube.alphaverse02007.workers.dev-f5c400?style=for-the-badge&labelColor=000000)](https://shorttube.alphaverse02007.workers.dev) [![github.com/GojoAlpha/ShortTube](https://img.shields.io/badge/github.com%2FGojoAlpha%2FShortTube-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/ShortTube)
+
+</div>
+
+<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=Tech%20Stack&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="Tech Stack"/>
 
 <div align="center">
@@ -148,6 +170,7 @@ open index.html
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 </div>
 
