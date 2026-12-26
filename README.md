@@ -142,7 +142,7 @@ open index.html
 
 <div align="center">
 
-[![stats](https://github-readme-stats.vercel.app/api?username=GojoAlpha&show_icons=true&title_color=f5c400&icon_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true&count_private=true)](https://github.com/GojoAlpha) [![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GojoAlpha&layout=compact&title_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true)](https://github.com/GojoAlpha)
+[![stats](https://github-readme-stats.vercel.app/api?username=GojoAlpha&show_icons=true&title_color=f5c400&icon_color=f5c400&text_color=e8e1c8&bg_color=0a0a0a&hide_border=true&count_private=true)](https://github.com/GojoAlpha)
 
 </div>
 
