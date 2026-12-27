@@ -18,7 +18,7 @@ Full stack developer focused on building clean, reliable software — from inter
 
 <div align="center">
 
-![FICFLOW](https://img.shields.io/badge/FICFLOW-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-gojoalpha.github.io/Ficflow-f5c400?style=for-the-badge&labelColor=000000)](https://gojoalpha.github.io/Ficflow/)
+![FICFLOW](https://img.shields.io/badge/FICFLOW-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-ficflow.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://ficflow.vercel.app)
 
 ![PONG-GAME](https://img.shields.io/badge/PONG--GAME-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge)
 
@@ -44,7 +44,7 @@ Full stack developer focused on building clean, reliable software — from inter
 
 <div align="center">
 
-[![READ NOW](https://img.shields.io/badge/READ%20NOW-gojoalpha.github.io/Ficflow-f5c400?style=for-the-badge&labelColor=000000)](https://gojoalpha.github.io/Ficflow/) [![github.com/GojoAlpha/Ficflow](https://img.shields.io/badge/github.com%2FGojoAlpha%2FFicflow-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/Ficflow)
+[![READ NOW](https://img.shields.io/badge/READ%20NOW-ficflow.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://ficflow.vercel.app) [![github.com/GojoAlpha/Ficflow](https://img.shields.io/badge/github.com%2FGojoAlpha%2FFicflow-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/Ficflow)
 
 </div>
 
@@ -133,16 +133,6 @@ open index.html
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-</div>
-
-<img src="https://cdn.jsdelivr.net/gh/GojoAlpha/GojoAlpha@main/divider.svg" width="100%" alt="" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:4a3a00&height=70&section=header&text=GitHub%20Stats&fontSize=32&fontColor=f5c400&fontAlignY=50" width="100%" alt="GitHub Stats"/>
-
-<div align="center">
-
-[![stats](./profile/stats.svg)](https://github.com/GojoAlpha)
 
 </div>
 
