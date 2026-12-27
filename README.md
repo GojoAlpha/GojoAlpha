@@ -18,7 +18,7 @@ Full stack developer focused on building clean, reliable software — from inter
 
 <div align="center">
 
-![FICFLOW](https://img.shields.io/badge/FICFLOW-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-ficflow.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://ficflow.vercel.app)
+![FICFLOW](https://img.shields.io/badge/FICFLOW-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge) [![LIVE](https://img.shields.io/badge/LIVE-ficflow--gamma.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://ficflow-gamma.vercel.app/)
 
 ![PONG-GAME](https://img.shields.io/badge/PONG--GAME-000000?style=for-the-badge) ![PUBLIC](https://img.shields.io/badge/PUBLIC-f5c400?style=for-the-badge)
 
@@ -44,7 +44,7 @@ Full stack developer focused on building clean, reliable software — from inter
 
 <div align="center">
 
-[![READ NOW](https://img.shields.io/badge/READ%20NOW-ficflow.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://ficflow.vercel.app) [![github.com/GojoAlpha/Ficflow](https://img.shields.io/badge/github.com%2FGojoAlpha%2FFicflow-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/Ficflow)
+[![READ NOW](https://img.shields.io/badge/READ%20NOW-ficflow--gamma.vercel.app-f5c400?style=for-the-badge&labelColor=000000)](https://ficflow-gamma.vercel.app/) [![github.com/GojoAlpha/Ficflow](https://img.shields.io/badge/github.com%2FGojoAlpha%2FFicflow-f5c400?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/GojoAlpha/Ficflow)
 
 </div>
 
